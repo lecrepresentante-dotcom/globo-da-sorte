@@ -1,0 +1,42 @@
+GLOBO DA SORTE — VERSÃO MULTIPLATAFORMA
+======================================
+PC / Notebook / Tablet / iPhone — GitHub Pages (PWA)
+
+PUBLICAÇÃO
+1. Extraia o ZIP.
+2. No GitHub, crie um repositório público, por exemplo globo-da-sorte.
+3. Use Add file > Upload files. Envie os arquivos extraídos diretamente
+   para a raiz do repositório (index.html deve estar na raiz).
+4. Commit changes.
+5. Settings > Pages > Deploy from a branch > main > /(root) > Save.
+6. Aguarde a publicação. Em Settings > Pages, abra Visit site.
+   O link terá o formato https://SEU-USUARIO.github.io/globo-da-sorte/
+
+INSTALAÇÃO
+PC ou notebook: abra o link no Edge ou Chrome e use Instalar aplicativo
+no menu do navegador (ou no botão do aplicativo, quando disponível).
+iPhone/iPad: Safari > Compartilhar > Adicionar à Tela de Início.
+Tablet Android: Chrome > menu de três pontos > Instalar aplicativo
+ou Adicionar à tela inicial (a opção pode variar conforme o navegador).
+
+USO OFFLINE
+Na primeira abertura, com internet, aguarde a mensagem
+"Pronto para uso offline neste aparelho." Instale e teste desconectado.
+Não é preciso servidor próprio, assinatura, PowerShell ou instalador.
+
+DADOS E SEGURANÇA
+O GitHub hospeda somente os arquivos do APP. Os dados dos participantes
+e ganhadores ficam localmente no navegador/app de cada aparelho.
+Não há sincronização automática. Exporte backups JSON regularmente e
+importe a partir dos arquivos no aparelho desejado. Para trazer seu
+histórico anterior do Windows, exporte o backup naquela versão e importe
+nesta. Nunca envie backups ou históricos reais para o repositório público.
+Se limpar os dados do navegador, desinstalar ou trocar de aparelho,
+poderá perder o histórico local. Preserve cópias de segurança.
+
+REGRAS
+Lista bloqueada durante a sessão. Cada pessoa pode ganhar apenas uma vez
+na sessão, mesmo que continue visível. O ganhador é gravado antes do fim
+da animação. Se fechar e reabrir o APP, a sessão será recuperada.
+Encerrar salva e limpa; cancelar grava o histórico como cancelado e limpa.
+Todos os nomes ficam disponíveis novamente apenas em uma nova sessão.

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#173451">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Globo da Sorte">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon-192.png">
+<link rel="apple-touch-icon" href="./icon-180.png">
+<link rel="stylesheet" href="./style.css">
+<title>Globo da Sorte</title>
+</head>
+<body>
+<main>
+<header><small>CONFRATERNIZE</small><h1>Globo da Sorte</h1><div id="headerClock" style="font-size:13px;color:#fff;font-variant-numeric:tabular-nums"></div></header>
+<section>
+<div class="header-actions"><button id="historyBtn">Consultar histórico</button><button id="install" hidden>Instalar aplicativo</button></div>
+<div class="notice" id="offlineStatus">Preparando aplicativo…</div>
+<label for="store">Estabelecimento</label><input id="store" placeholder="Nome da loja" autocomplete="off" maxlength="160">
+<label for="names">Participantes — um nome por linha</label><textarea id="names" rows="5" placeholder="Digite os nomes dos presentes" spellcheck="false"></textarea>
+<div class="stats"><div><b id="total">0</b>Presentes</div><div><b id="available">0</b>Disponíveis</div><div><b id="count">0</b>Premiados</div></div>
+<label for="gift">Brinde a ser sorteado</label><input id="gift" placeholder="Nome do brinde" autocomplete="off" maxlength="160">
+<canvas id="globe" width="680" height="560" aria-label="Globo animado de sorteio"></canvas>
+<div id="status" role="status" aria-live="polite">Carregando histórico…</div>
+<button id="draw" class="wide" disabled>▶ INICIAR SORTEIO</button>
+<div id="result" hidden><div>🏆 PARABÉNS!</div><div id="winner"></div><p id="prize"></p><button id="next" class="gold">CONTINUAR</button> <button id="finish">ENCERRAR</button></div>
+<div id="roster"></div>
+<button id="finish2" hidden class="wide">Encerrar e salvar sorteio</button>
+<button id="cancel" hidden class="wide cancel">Cancelar sessão</button>
+</section>
+<section id="history" hidden>
+<h2>Histórico de sorteios</h2><input id="search" aria-label="Pesquisar histórico" placeholder="Buscar estabelecimento, data ou ganhador">
+<div id="records"></div>
+<div class="history-actions"><button id="backup" disabled>Exportar backup</button><button id="restore" disabled>Importar backup</button><input type="file" id="file" accept=".json,application/json" hidden><button id="print">Imprimir / salvar PDF</button></div>
+<p><small>Os dados ficam armazenados neste navegador e aparelho. Não há sincronização automática. Exporte backups regularmente.</small></p>
+</section>
+</main>
+<script src="./app.js" defer></script>
+</body></html>
